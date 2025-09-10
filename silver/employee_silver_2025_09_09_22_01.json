@@ -1,0 +1,27 @@
+[
+    {
+        "Name":"ram",
+        "EMP_Id":1,
+        "Address":"Pune"
+    },
+    {
+        "Name":"akshata",
+        "EMP_Id":2,
+        "Address":"Mumbai"
+    },
+    {
+        "Name":"neha",
+        "EMP_Id":3,
+        "Address":"Pune"
+    },
+    {
+        "Name":"akshay",
+        "EMP_Id":4,
+        "Address":"Chennai"
+    },
+    {
+        "Name":"sweta",
+        "EMP_Id":5,
+        "Address":"Mumbai"
+    }
+]
